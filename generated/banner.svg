@@ -107,7 +107,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <g class="t" style="animation-delay: 4.63s"><text x="22.0" y="285" class="h2 b" textLength="33.6">C:\&gt;</text><rect class="cur" x="64.0" y="272" width="7.4" height="16"/></g>
 <g clip-path="url(#inside)"><g style="animation: tape 113s linear infinite">
 <text x="22.0" y="323" class="sec" textLength="142.8">ble_emergency_app</text>
-<text x="173.2" y="323" class="h3 b" textLength="16.8">*1</text>
+<text x="173.2" y="323" class="h3 b" textLength="16.8">*2</text>
 <text x="198.4" y="323" class="dim" textLength="25.2">+++</text>
 <text x="232.0" y="323" class="sec" textLength="109.2">xiangqi-arena</text>
 <text x="349.6" y="323" class="h6" textLength="100.8">&lt;TypeScript&gt;</text>
@@ -142,7 +142,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <text x="2852.8" y="323" class="sec" textLength="176.4">ThinhPC-Store-ASP.NET</text>
 <text x="3037.6" y="323" class="dim" textLength="25.2">+++</text>
 <text x="3071.2" y="323" class="sec" textLength="142.8">ble_emergency_app</text>
-<text x="3222.4" y="323" class="h3 b" textLength="16.8">*1</text>
+<text x="3222.4" y="323" class="h3 b" textLength="16.8">*2</text>
 <text x="3247.6" y="323" class="dim" textLength="25.2">+++</text>
 <text x="3281.2" y="323" class="sec" textLength="109.2">xiangqi-arena</text>
 <text x="3398.8" y="323" class="h6" textLength="100.8">&lt;TypeScript&gt;</text>
