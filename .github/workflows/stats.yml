@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [stats.py, .github/workflows/stats.yml]
+    paths: [stats.py, harbor.py, .github/workflows/stats.yml]
 
 permissions:
   contents: write
