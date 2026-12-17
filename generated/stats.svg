@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="241" viewBox="0 0 960 241" role="img" aria-labelledby="title">
-<title id="title">Contributions (1y) 461, Public repos 14, Stars 2, Forks 0, Followers 3. Languages by bytes of code: TypeScript 63.9%, Dart 14.4%, Python 9.4%, C# 3.4%, JavaScript 3.4%, HTML 2.5%, Kotlin 0.9%, Other 2.2%</title>
+<title id="title">Contributions (1y) 489, Public repos 16, Stars 2, Forks 0, Followers 3. Languages by bytes of code: TypeScript 64.4%, Dart 13.1%, Python 8.6%, JavaScript 3.5%, C# 3.1%, Java 2.3%, HTML 2.3%, Other 2.8%</title>
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <path fill="#101e35" d="M0 0h960v241h-960z"/>
-<text x="122" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#51ebff">461</text>
+<text x="122" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#51ebff">489</text>
 <text x="122" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#c3d4e6">Contributions (1y)</text>
 <path fill="#31435b" d="M211 26h1v54h-1z"/>
-<text x="301" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#ffa06e">14</text>
+<text x="301" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#ffa06e">16</text>
 <text x="301" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#c3d4e6">Public repos</text>
 <path fill="#31435b" d="M390 26h1v54h-1z"/>
 <text x="480" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#51ebff">2</text>
@@ -17,36 +17,36 @@
 <text x="838" y="50" text-anchor="middle" font-size="33" font-weight="700" fill="#51ebff">3</text>
 <text x="838" y="78" text-anchor="middle" font-size="17" font-weight="400" fill="#c3d4e6">Followers</text>
 <text x="32" y="117" text-anchor="start" font-size="17" font-weight="700" fill="#fff2ce">Languages by code size</text>
-<path fill="#57dded" d="M32 131h571.972v10h-571.972z"/>
+<path fill="#57dded" d="M32 131h576.976v10h-576.976z"/>
 <path fill="#57dded" d="M32 159h10v10h-10z"/>
 <text x="50" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">TypeScript</text>
-<text x="237" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">63.9%</text>
-<path fill="#ff8c58" d="M603.972 131h128.895v10h-128.895z"/>
+<text x="237" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">64.4%</text>
+<path fill="#ff8c58" d="M608.976 131h117.3v10h-117.3z"/>
 <path fill="#ff8c58" d="M261 159h10v10h-10z"/>
 <text x="279" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Dart</text>
-<text x="466" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">14.4%</text>
-<path fill="#ffcf75" d="M732.867 131h84.14v10h-84.14z"/>
+<text x="466" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">13.1%</text>
+<path fill="#ffcf75" d="M726.277 131h76.783v10h-76.783z"/>
 <path fill="#ffcf75" d="M490 159h10v10h-10z"/>
 <text x="508" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Python</text>
-<text x="695" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">9.4%</text>
-<path fill="#bda4ed" d="M817.007 131h30.434v10h-30.434z"/>
-<path fill="#bda4ed" d="M719 159h10v10h-10z"/>
-<text x="737" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">C#</text>
-<text x="924" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.4%</text>
-<path fill="#6ca9fc" d="M847.441 131h30.434v10h-30.434z"/>
-<path fill="#6ca9fc" d="M32 189h10v10h-10z"/>
-<text x="50" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">JavaScript</text>
-<text x="237" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.4%</text>
-<path fill="#e2728b" d="M877.874 131h22.378v10h-22.378z"/>
-<path fill="#e2728b" d="M261 189h10v10h-10z"/>
-<text x="279" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">HTML</text>
-<text x="466" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.5%</text>
-<path fill="#72d9b0" d="M900.252 131h8.056v10h-8.056z"/>
-<path fill="#72d9b0" d="M490 189h10v10h-10z"/>
-<text x="508" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Kotlin</text>
-<text x="695" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">0.9%</text>
-<path fill="#93a5bc" d="M908.308 131h19.692v10h-19.692z"/>
+<text x="695" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">8.6%</text>
+<path fill="#6ca9fc" d="M803.06 131h31.207v10h-31.207z"/>
+<path fill="#6ca9fc" d="M719 159h10v10h-10z"/>
+<text x="737" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">JavaScript</text>
+<text x="924" y="170" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.5%</text>
+<path fill="#bda4ed" d="M834.266 131h27.729v10h-27.729z"/>
+<path fill="#bda4ed" d="M32 189h10v10h-10z"/>
+<text x="50" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">C#</text>
+<text x="237" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.1%</text>
+<path fill="#72d9b0" d="M861.995 131h20.516v10h-20.516z"/>
+<path fill="#72d9b0" d="M261 189h10v10h-10z"/>
+<text x="279" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Java</text>
+<text x="466" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.3%</text>
+<path fill="#e2728b" d="M882.511 131h20.246v10h-20.246z"/>
+<path fill="#e2728b" d="M490 189h10v10h-10z"/>
+<text x="508" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">HTML</text>
+<text x="695" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.3%</text>
+<path fill="#93a5bc" d="M902.757 131h25.243v10h-25.243z"/>
 <path fill="#93a5bc" d="M719 189h10v10h-10z"/>
 <text x="737" y="200" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Other</text>
-<text x="924" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.2%</text>
+<text x="924" y="200" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.8%</text>
 </g></svg>
