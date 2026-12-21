@@ -7,9 +7,11 @@ I’m Thinh, a third-year IT student in Ho Chi Minh City studying **Machine Lear
 
 ### Research
 
-**How much video quality would you trade for fewer stalls?** My [GoStreamRL](https://github.com/LixusThinh/GoStreamRL) simulator replays network traces and tracks startup delay, buffer levels and stalls. My next experiment will test a risk-aware Double DQN policy on traces it hasn't seen during training.
+**Does a higher video quality-of-experience score mean less time spent rebuffering?** In my [DQN comparison](https://github.com/LixusThinh/DQN_ABR_Project), DQN scored higher than BOLA on average (1.64 vs. 1.56), yet its [mean rebuffering ratio](https://github.com/LixusThinh/DQN_ABR_Project/blob/7e6b3dd430834b14b912c5c8a2485c2a9415942c/results/metrics.csv) was 1.49% versus BOLA’s 0.56% across 20 episodes per policy.
 
-Earlier, I [compared DQN with BOLA and rate-based policies](https://github.com/LixusThinh/DQN_ABR_Project) and [explored content-aware rewards for streaming](https://github.com/LixusThinh/abr-content-aware). I’m also studying multi-view clustering and language models.
+I built [GoStreamRL](https://github.com/LixusThinh/GoStreamRL) to replay network traces and measure startup delay, buffer levels and stalls. Next, I plan to test a risk-aware Double DQN policy on unseen traces.
+
+I’ve also explored [content-aware rewards for streaming](https://github.com/LixusThinh/abr-content-aware). I’m studying multi-view clustering and language models.
 
 ### Selected projects
 
