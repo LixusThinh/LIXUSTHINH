@@ -1,5 +1,6 @@
-"""Render a 960x340 2.5D vector harbor diorama at sunset for a GitHub profile."""
+"""Render a 960x414 2.5D vector harbor diorama at sunset for a GitHub profile."""
 from html import escape
+from random import Random
 
 # Public palette constants (TEAL and CREAM are also imported by stats.py).
 INDIGO = "#302959"
@@ -16,24 +17,36 @@ FONT_STACK = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial
 
 STYLE = """
 @media (prefers-reduced-motion: no-preference) {
-  /* Start mid-crossing. Both endpoints clear the frame, including the wake. */
+  /* Every full cycle (including both directions of alternate) divides 36s. */
   .crossing { animation: sailWest 36s linear -14s infinite; }
-  .swell { animation: heave 6s ease-in-out infinite; }
-  .buoy-a { animation: buoyBobA 5.2s ease-in-out infinite; }
-  .buoy-b { animation: buoyBobB 6.4s ease-in-out infinite; }
-  .glint-a { animation: glintPulse 4.6s ease-in-out infinite alternate; }
-  .glint-b { animation: glintPulse 5.8s ease-in-out -2.4s infinite alternate; }
-  .glint-c { animation: glintDrift 7.5s ease-in-out infinite alternate; }
-  .beam-glow { animation: beamPulse 6.8s ease-in-out infinite; }
+  .plume { animation: dissipate 4s ease-out infinite; }
+  .foam { animation: foamTrail 2s linear infinite; }
+  .swell { transform-origin: 650px 280px; animation: heave 6s ease-in-out infinite; }
+  .buoy-a { animation: buoyBobA 4.5s ease-in-out infinite; }
+  .buoy-b { animation: buoyBobB 6s ease-in-out infinite; }
+  .glint-a { animation: glintPulse 4.5s ease-in-out infinite alternate; }
+  .glint-b { animation: glintPulse 6s ease-in-out -2.4s infinite alternate; }
+  .glint-c { animation: glintDrift 9s ease-in-out infinite alternate; }
+  .beam-glow { animation: beamPulse 7.2s ease-in-out infinite; }
   .beacon-dot { animation: beaconBlink 3.6s ease-in-out infinite; }
 }
 @keyframes sailWest {
-  from { transform: translateX(534px); }
-  to { transform: translateX(-896px); }
+  from { transform: translateX(536px); }
+  to { transform: translateX(-912px); }
+}
+@keyframes dissipate {
+  from { transform: translate(0,0) scale(.45); opacity: 0; }
+  15% { opacity: .24; }
+  to { transform: translate(70px,-24px) scale(1.7); opacity: 0; }
+}
+@keyframes foamTrail {
+  to { stroke-dashoffset: -68; }
 }
 @keyframes heave {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-2px); }
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-1px) rotate(-.23deg); }
+  50% { transform: translateY(-2.25px) rotate(0deg); }
+  75% { transform: translateY(-1px) rotate(.23deg); }
 }
 @keyframes buoyBobA {
   0%, 100% { transform: translate(0px, 0px) rotate(-1.4deg); }
@@ -117,38 +130,26 @@ def _box_faces(ox, oy, u0, v0, z0, du, dv, dz, top, front, right, rim=None):
 
 def _defs():
     return """<defs>
-  <clipPath id="frame"><rect width="960" height="340"/></clipPath>
+  <clipPath id="frame"><rect width="960" height="414"/></clipPath>
 
-  <!-- Sky and directional sunset from upper left cooling into indigo on the right -->
-  <linearGradient id="sky-grad" x1="0.34" y1="0" x2="0.48" y2="1">
-    <stop offset="0%" stop-color="#19163b"/>
-    <stop offset="28%" stop-color="#302959"/>
-    <stop offset="56%" stop-color="#5a3b6e"/>
-    <stop offset="80%" stop-color="#b65d72"/>
-    <stop offset="94%" stop-color="#ff896b"/>
-    <stop offset="100%" stop-color="#ffd3a0"/>
+  <linearGradient id="sky-grad" x2="0" y2="1">
+    <stop stop-color="#191836"/>
+    <stop offset=".46" stop-color="#523668"/>
+    <stop offset=".83" stop-color="#bf667c"/>
+    <stop offset="1" stop-color="#ffb07d"/>
   </linearGradient>
-  <radialGradient id="sunset-left-glow" cx="0.27" cy="0.72" r="0.58">
-    <stop offset="0%" stop-color="#fff1cf" stop-opacity="0.54"/>
-    <stop offset="24%" stop-color="#ff896b" stop-opacity="0.42"/>
-    <stop offset="58%" stop-color="#a85171" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#302959" stop-opacity="0"/>
+  <radialGradient id="dusk" cx=".5" cy=".92" r=".48" gradientTransform="translate(0 -1.38) scale(1 2.5)">
+    <stop stop-color="#ffce91"/>
+    <stop offset=".35" stop-color="#ff8c68" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#cd5c79" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="right-dusk-cool" x1="0.38" y1="0.4" x2="1" y2="0.15">
-    <stop offset="0%" stop-color="#302959" stop-opacity="0"/>
-    <stop offset="55%" stop-color="#272252" stop-opacity="0.42"/>
-    <stop offset="100%" stop-color="#18163a" stop-opacity="0.72"/>
+  <linearGradient id="shade">
+    <stop stop-color="#141939" stop-opacity=".94"/>
+    <stop offset=".25" stop-color="#292048" stop-opacity=".74"/>
+    <stop offset=".48" stop-color="#35224b" stop-opacity="0"/>
+    <stop offset=".75" stop-color="#382655" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#161e43" stop-opacity=".8"/>
   </linearGradient>
-  <linearGradient id="upper-left-sunwash" x1="0" y1="0" x2="0.78" y2="0.88">
-    <stop offset="0%" stop-color="#ff9d7e" stop-opacity="0.12"/>
-    <stop offset="46%" stop-color="#ff896b" stop-opacity="0.06"/>
-    <stop offset="100%" stop-color="#302959" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="title-scrim" cx="0.22" cy="0.32" r="0.34">
-    <stop offset="0%" stop-color="#181538" stop-opacity="0.46"/>
-    <stop offset="56%" stop-color="#221c47" stop-opacity="0.20"/>
-    <stop offset="100%" stop-color="#302959" stop-opacity="0"/>
-  </radialGradient>
   <radialGradient id="sun-halo" cx="0.5" cy="0.5" r="0.5">
     <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.94"/>
     <stop offset="22%" stop-color="#ffc38a" stop-opacity="0.58"/>
@@ -167,12 +168,6 @@ def _defs():
     <stop offset="65%" stop-color="#cc6c74" stop-opacity="0.88"/>
     <stop offset="100%" stop-color="#ffbe92" stop-opacity="0.94"/>
   </linearGradient>
-  <linearGradient id="cloud-high" x1="0" y1="0" x2="0.3" y2="1">
-    <stop offset="0%" stop-color="#3e3161" stop-opacity="0.72"/>
-    <stop offset="72%" stop-color="#874f70" stop-opacity="0.76"/>
-    <stop offset="100%" stop-color="#f2927a" stop-opacity="0.80"/>
-  </linearGradient>
-
   <!-- Distant hills -->
   <linearGradient id="hill-far" x1="0.15" y1="0" x2="0.7" y2="1">
     <stop offset="0%" stop-color="#8b5879"/>
@@ -187,22 +182,18 @@ def _defs():
     <stop offset="100%" stop-color="#192347"/>
   </linearGradient>
 
-  <!-- Harbor water (seamless vertical blend with zero hard band edge) -->
-  <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#264968"/>
-    <stop offset="18%" stop-color="#173857"/>
-    <stop offset="50%" stop-color="#102944"/>
-    <stop offset="100%" stop-color="#071629"/>
+  <linearGradient id="water-grad" x2="0" y2="1">
+    <stop stop-color="#a97387"/>
+    <stop offset=".13" stop-color="#504978"/>
+    <stop offset=".44" stop-color="#214869"/>
+    <stop offset=".77" stop-color="#102e50"/>
+    <stop offset="1" stop-color="#091c35"/>
   </linearGradient>
-  <linearGradient id="water-horizon-fade" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#ff9d7d" stop-opacity="0.28"/>
-    <stop offset="32%" stop-color="#d47274" stop-opacity="0.11"/>
-    <stop offset="100%" stop-color="#102944" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="water-sun-pool" cx="0.30" cy="0.02" r="0.34">
-    <stop offset="0%" stop-color="#ffd59e" stop-opacity="0.40"/>
-    <stop offset="40%" stop-color="#ff896b" stop-opacity="0.18"/>
-    <stop offset="100%" stop-color="#102944" stop-opacity="0"/>
+  <radialGradient id="sun-pool" cx=".5" cy="0" r=".38" gradientTransform="scale(1 3)">
+    <stop stop-color="#ffcd86"/>
+    <stop offset=".25" stop-color="#ff8161" stop-opacity=".78"/>
+    <stop offset=".69" stop-color="#e87580" stop-opacity=".24"/>
+    <stop offset="1" stop-color="#c47080" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="water-shadow" x1="0" y1="0" x2="1" y2="0.45">
     <stop offset="0%" stop-color="#061122" stop-opacity="0.74"/>
@@ -364,209 +355,82 @@ def _defs():
 
 def _sky():
     yield '<g id="sky">'
-    yield '<rect width="960" height="206" fill="url(#sky-grad)"/>'
-    yield '<rect width="960" height="206" fill="url(#sunset-left-glow)"/>'
-    yield '<rect width="960" height="206" fill="url(#right-dusk-cool)"/>'
-    yield '<rect width="960" height="206" fill="url(#upper-left-sunwash)"/>'
-    # Seamless radial twilight scrim behind upper-left typography (no hard oval edge)
-    yield '<rect width="960" height="206" fill="url(#title-scrim)"/>'
-
-    # Delicate twilight stars in the deeper indigo upper-right zenith
-    stars = [
-        (486, 22, 1.2, 0.72), (552, 34, 1.0, 0.56), (626, 18, 1.5, 0.82),
-        (696, 40, 1.1, 0.60), (754, 20, 1.3, 0.78), (826, 28, 1.0, 0.64),
-        (888, 16, 1.4, 0.80), (928, 42, 1.1, 0.56), (434, 38, 0.9, 0.44),
-        (590, 52, 0.9, 0.44), (796, 52, 1.0, 0.50), (912, 76, 0.9, 0.40),
-    ]
-    for sx, sy, sr, sop in stars:
-        yield f'<circle cx="{sx}" cy="{sy}" r="{sr}" fill="{CREAM}" opacity="{sop}"/>'
-    for sx, sy in [(626, 18), (888, 16)]:
-        yield (
-            f'<path d="M{sx-4.5} {sy}L{sx} {sy-1}L{sx+4.5} {sy}L{sx} {sy+1}Z'
-            f'M{sx} {sy-4.5}L{sx+1} {sy}L{sx} {sy+4.5}L{sx-1} {sy}Z" '
-            f'fill="{CREAM}" opacity="0.68"/>'
-        )
-
-    # Warm sunset orb framed cleanly in the sky gap between lighthouse and ship bow
-    yield '<circle cx="292" cy="162" r="134" fill="url(#sun-halo)"/>'
-    yield '<circle cx="292" cy="165" r="32" fill="url(#sun-disc)"/>'
-    yield '<circle cx="292" cy="165" r="32" fill="none" stroke="#fff8e3" stroke-width="1.2" opacity="0.58"/>'
-
-    # Sculpted twilight clouds (warm coral undersides, cool indigo tops, clear of typography)
-    yield (
-        '<path d="M460 62 C474 50 498 50 512 58 C526 46 556 46 572 58 '
-        'C588 53 608 56 618 64 L634 66 C638 68 636 72 628 72 L450 72 '
-        'C444 72 444 66 452 64 Z" fill="url(#cloud-high)" opacity="0.72"/>'
-    )
-    yield '<path d="M454 71 Q542 74 628 71" fill="none" stroke="#ffb38a" stroke-width="1.3" opacity="0.62"/>'
-
-    yield (
-        '<path d="M698 50 C712 38 740 37 756 47 C772 35 808 35 826 48 '
-        'C842 43 866 46 876 54 L896 56 C902 58 900 62 892 62 L686 62 '
-        'C680 62 680 56 688 54 Z" fill="url(#cloud-high)" opacity="0.60"/>'
-    )
-    yield '<path d="M690 61 Q790 64 890 61" fill="none" stroke="#f0927c" stroke-width="1.1" opacity="0.50"/>'
-
-    yield (
-        '<path d="M190 135 C204 125 226 124 240 131 C254 121 280 123 294 133 '
-        'L314 136 C320 138 318 142 310 142 L180 142 C174 142 174 137 182 136 Z" '
-        'fill="url(#cloud-warm)" opacity="0.80"/>'
-    )
-    yield '<path d="M184 141 Q247 144 310 141" fill="none" stroke="#fff1cf" stroke-width="1.5" opacity="0.78"/>'
-
-    yield (
-        '<path d="M356 106 C370 94 396 93 412 102 C428 89 464 89 482 102 '
-        'C498 96 520 98 530 107 L550 110 C556 112 554 116 544 116 L344 116 '
-        'C338 116 338 110 346 108 Z" fill="url(#cloud-warm)" opacity="0.72"/>'
-    )
-    yield '<path d="M348 115 Q444 118 542 115" fill="none" stroke="#ffcca0" stroke-width="1.3" opacity="0.64"/>'
-
-    # Distant seabirds in clean silhouettes near sunset
-    for bx, by, sc in [(364, 134, 1.0), (380, 127, 0.82), (392, 139, 0.72), (226, 152, 0.84), (240, 147, 0.68)]:
-        w, h = 7.4 * sc, 2.9 * sc
-        yield (
-            f'<path d="M{_f(bx-w)} {_f(by)} Q{_f(bx-w*0.45)} {_f(by-h)} {_f(bx)} {_f(by+0.6)} '
-            f'Q{_f(bx+w*0.45)} {_f(by-h)} {_f(bx+w)} {_f(by)}" '
-            f'fill="none" stroke="#3c2b59" stroke-width="{_f(1.3*sc)}" stroke-linecap="round" opacity="0.72"/>'
-        )
+    for layer in ('sky-grad', 'dusk', 'shade'):
+        yield rect(0, 0, 960, 146, f'url(#{layer})')
+    rng = Random(1800)
+    for _ in range(40):
+        x, y = rng.randrange(10,950), rng.randrange(6,78)
+        if x < 360 and y > 16:
+            continue
+        yield f'<circle cx="{x}" cy="{y}" r="{rng.choice([.6,.9,1.1])}" fill="#ffedc7" opacity=".65"/>'
+    yield '<circle cx="480" cy="109" r="108" fill="url(#sun-halo)"/>'
+    yield '<circle cx="480" cy="111" r="42" fill="url(#sun-disc)"/>'
+    # Low, wind-sheared cloud banks. Their rims catch the last direct light.
+    for x,y,k in [(347,56,.74),(528,37,.9),(595,77,1.12),(363,91,.38)]:
+        yield f'<g transform="translate({x} {y}) scale({k})">'
+        yield ('<path d="M0 0Q5 -4 28 -5Q41 -19 62 -12Q90 -34 129 -10'
+               'Q148 -14 165 -5L198 -1Q136 3 0 0" fill="url(#cloud-warm)" opacity=".66"/>')
+        yield '<path d="M20 0Q104 2 193 -1" stroke="#ffcd94" opacity=".7" fill="none"/></g>'
+    for x,y,k in [(404,77,1.1),(421,68,.85),(428,82,.67),(546,93,.87),(561,88,.55)]:
+        yield (f'<path transform="translate({x} {y}) scale({k})" d="M-7 -2Q-2 -2 0 1Q2 -3 7 -4" '
+               'fill="none" stroke="#4b3259" stroke-linecap="round" stroke-width="1.55"/>')
     yield '</g>'
 
 
 def _distant_hills():
-    yield '<g id="distant-hills">'
-    # Layer 1: Farthest atmospheric coastal range (kept lower behind lighthouse lantern for pure silhouette)
-    yield (
-        '<path d="M0 182 C44 174 88 172 138 178 C184 184 224 190 268 190 '
-        'C318 190 356 172 412 166 C466 160 518 178 574 182 '
-        'C634 186 692 169 758 166 C824 163 896 176 960 171 L960 206 L0 206 Z" '
-        'fill="url(#hill-far)"/>'
-    )
-    # Warm sunset rim on left-facing distant slopes
-    yield (
-        '<path d="M0 182 C44 174 88 172 138 178 '
-        'M336 182 C364 174 388 169 412 166 C430 164 446 166 462 169 '
-        'M696 173 C720 168 740 166 758 166" '
-        'fill="none" stroke="#ffba94" stroke-width="1.2" opacity="0.54"/>'
-    )
-
-    # Layer 2: Mid-distance indigo coastal hills
-    yield (
-        '<path d="M0 190 C44 184 92 184 142 190 C184 195 218 198 258 197 '
-        'C298 196 334 186 378 185 C424 184 466 194 522 197 '
-        'C610 201 742 192 850 186 C896 183 932 186 960 189 L960 206 L0 206 Z" '
-        'fill="url(#hill-mid)"/>'
-    )
-    yield (
-        '<path d="M328 191 C346 187 362 185 378 185" '
-        'fill="none" stroke="#d97d7e" stroke-width="1.1" opacity="0.44"/>'
-    )
-
-    # Layer 3: Far harbor spit & subtle distant gantry cranes fading into evening haze
-    yield (
-        '<path d="M0 198 C64 194 140 196 218 199 C272 201 326 197 382 197 '
-        'C426 197 456 201 504 202 L960 202 L960 206 L0 206 Z" fill="url(#hill-near)"/>'
-    )
-    for cx, sc in [(340, 0.90), (366, 0.76)]:
-        y0 = 198.5
-        h = 19.0 * sc
-        boom_l = 15.0 * sc
-        yield (
-            f'<g opacity="0.48" stroke="#302959" fill="none" stroke-linecap="round">'
-            f'<path d="M{_f(cx)} {_f(y0)} L{_f(cx+2*sc)} {_f(y0-h)} L{_f(cx+5*sc)} {_f(y0)} '
-            f'M{_f(cx-6*sc)} {_f(y0-h*0.72)} L{_f(cx+boom_l)} {_f(y0-h*0.84)} '
-            f'M{_f(cx+2*sc)} {_f(y0-h)} L{_f(cx+boom_l-1*sc)} {_f(y0-h*0.84)} '
-            f'M{_f(cx+2*sc)} {_f(y0-h)} L{_f(cx-5*sc)} {_f(y0-h*0.72)}" stroke-width="{_f(1.2*sc)}"/>'
-            f'<circle cx="{_f(cx+2*sc)}" cy="{_f(y0-h-1)}" r="{_f(1.0*sc)}" fill="{CORAL}" stroke="none"/>'
-            f'</g>'
-        )
+    yield '<g id="coast">'
+    # Two headlands frame the open water directly below the sun.
+    yield ('<path fill="url(#hill-far)" d="M0 108L135 110 211 116 289 106 306 105 '
+           '356 96 409 117 432 119 465 139H0ZM502 137L556 115 575 117 630 91 '
+           '651 97 723 66 816 109 960 85V142Z"/>')
+    yield ('<path fill="url(#hill-mid)" d="M0 102L84 115 149 104 220 127 316 110 '
+           '394 134 438 141H0ZM547 141L626 117 661 118 731 96 781 105 960 80V143Z"/>')
+    yield ('<path fill="#ffa78b" opacity=".37" d="M356 96L409 117 392 114 377 107 373 108Z'
+           'M630 91L575 117 607 106ZM723 66L651 97 685 85Z"/>')
+    yield '<path fill="url(#hill-near)" d="M0 122L154 130 279 134 390 142H0ZM601 142L778 119 960 114V143Z"/>'
+    rng = Random(225)
+    for x in range(2,318,10):
+        y = rng.randrange(119,134) + x//42
+        yield rect(x,y,11,142-y,'#27274c')
+        if rng.randrange(3):
+            yield rect(x+1,y+3,4,1.5,'#ffbd88')
+    for x,k in [(254,.83),(290,1),(319,.68)]:
+        yield (f'<g transform="translate({x} 141) scale({k})" stroke="#282648" fill="none" '
+               'stroke-width="2"><path d="M-6 0L0 -34 6 0M-10 -21L25 -26M-10 -21L0 -34 25 -26 '
+               'M-4 -13H4M-4 -8H4"/><path stroke-width="1" d="M20 -25v12"/>'
+               '<circle r="1.3" cy="-34" fill="#ffb18c" stroke="none"/></g>')
     yield '</g>'
 
 
 def _water_base():
     yield '<g id="water">'
-    yield '<rect x="0" y="202" width="960" height="138" fill="url(#water-grad)"/>'
-    # Seamless vertical sunset sheen fade (no hard lower edge)
-    yield '<rect x="0" y="202" width="960" height="58" fill="url(#water-horizon-fade)"/>'
-    yield '<rect x="0" y="202" width="960" height="110" fill="url(#water-sun-pool)"/>'
-
-    # Crisp horizon waterline highlight
-    yield '<line x1="0" y1="202.5" x2="960" y2="202.5" stroke="#ffc4a2" stroke-width="1" opacity="0.42"/>'
-
-    # Sun reflection shimmer column across the harbor channel
-    sun_ripples_a = [
-        (272, 205, 42, 2.0, CREAM, 0.80),
-        (262, 211, 58, 2.3, "#ffd59e", 0.72),
-        (270, 218, 46, 2.2, CREAM, 0.76),
-        (256, 226, 68, 2.6, CORAL, 0.62),
-        (274, 234, 38, 2.3, CREAM, 0.74),
-        (250, 244, 78, 2.8, "#ffaa82", 0.56),
-        (266, 255, 52, 2.6, CREAM, 0.66),
-        (244, 268, 86, 3.0, CORAL, 0.46),
-        (264, 282, 54, 2.8, "#ffd099", 0.50),
-        (246, 300, 74, 3.0, CORAL, 0.34),
-        (260, 316, 48, 2.6, "#ffba8c", 0.30),
-        (268, 329, 34, 2.2, CREAM, 0.24),
-    ]
-    yield '<g class="glint-a">'
-    for rx, ry, rw, rh, col, op in sun_ripples_a:
-        yield f'<rect x="{rx}" y="{ry}" width="{rw}" height="{rh}" rx="{_f(rh/2)}" fill="{col}" opacity="{op}"/>'
-    yield '</g>'
-
-    sun_ripples_b = [
-        (280, 208, 26, 1.8, CREAM, 0.86),
-        (252, 214, 20, 1.8, CORAL, 0.54),
-        (310, 221, 24, 2.0, "#ffbe8c", 0.58),
-        (282, 230, 30, 2.2, CREAM, 0.78),
-        (242, 239, 26, 2.2, CORAL, 0.46),
-        (312, 249, 28, 2.3, "#ff9e7d", 0.48),
-        (276, 261, 34, 2.5, CREAM, 0.62),
-        (236, 275, 24, 2.3, CORAL, 0.40),
-        (316, 290, 30, 2.3, "#ffaa80", 0.36),
-        (252, 308, 42, 2.5, "#ff9a78", 0.28),
-        (284, 322, 26, 2.2, CREAM, 0.26),
-    ]
-    yield '<g class="glint-b">'
-    for rx, ry, rw, rh, col, op in sun_ripples_b:
-        yield f'<rect x="{rx}" y="{ry}" width="{rw}" height="{rh}" rx="{_f(rh/2)}" fill="{col}" opacity="{op}"/>'
-    yield '</g>'
-
-    # Subtle ambient teal & indigo water wave lines across harbor depth
-    static_waves = [
-        (198, 214, 34, 1.5, "#4d7c94", 0.34), (364, 216, 46, 1.5, "#4d7c94", 0.30),
-        (174, 228, 42, 1.7, "#315f7c", 0.36), (348, 240, 52, 1.8, "#2f5f7d", 0.38),
-        (194, 254, 38, 1.8, "#2a5675", 0.40), (332, 266, 42, 1.8, TEAL, 0.26),
-        (180, 312, 60, 2.0, "#1c4566", 0.48), (342, 316, 72, 2.2, "#1e4a6b", 0.46),
-        (456, 320, 92, 2.2, "#1a4263", 0.46), (616, 327, 110, 2.4, "#1a4263", 0.44),
-        (786, 318, 96, 2.2, "#1d486a", 0.44), (518, 307, 76, 1.9, TEAL, 0.22),
-        (706, 309, 84, 2.0, TEAL, 0.20), (842, 302, 68, 1.9, "#285878", 0.36),
-        (904, 244, 40, 1.7, "#33617e", 0.30), (912, 268, 36, 1.9, "#255070", 0.34),
-    ]
-    for wx, wy, ww, wh, col, op in static_waves:
-        yield f'<rect x="{wx}" y="{wy}" width="{ww}" height="{wh}" rx="{_f(wh/2)}" fill="{col}" opacity="{op}"/>'
-
-    # Gently drifting teal & warm lighthouse/sunset water glints
-    drift_glints = [
-        (218, 242, 22, 1.6, TEAL, 0.44),
-        (340, 254, 26, 1.8, TEAL, 0.46),
-        (212, 298, 30, 1.9, TEAL, 0.38),
-        (356, 304, 34, 1.9, TEAL, 0.34),
-        (482, 313, 42, 1.9, TEAL, 0.30),
-        (658, 315, 38, 1.9, TEAL, 0.28),
-        (798, 310, 32, 1.9, TEAL, 0.30),
-        (98, 318, 30, 2.0, "#ffbc8c", 0.36),
-        (116, 327, 24, 1.8, CREAM, 0.30),
-        (104, 334, 18, 1.6, CORAL, 0.24),
-    ]
-    yield '<g class="glint-c">'
-    for gx, gy, gw, gh, col, op in drift_glints:
-        yield f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" rx="{_f(gh/2)}" fill="{col}" opacity="{op}"/>'
-    yield '</g>'
-
+    yield rect(0,142,960,272,'url(#water-grad)')
+    yield rect(0,142,960,272,'url(#sun-pool)')
+    yield _line((0,142),(960,142),'#ffc998',1,.64)
+    # Short, crowded facets near the horizon widen and separate toward the camera.
+    rng = Random(603)
+    for phase in 'abc':
+        yield f'<g class="glint-{phase}">'
+        for _ in range(58):
+            depth = rng.random() ** 1.65
+            x = rng.randrange(960)
+            y = round(144+266*depth,1)
+            length = round((10+depth*66)*rng.uniform(.3,1),1)
+            color = rng.choice(['#142344','#99e9f2','#c6bdeb','#1d325a'])
+            yield _line((x,y),(x+length,y),color,.7+depth*1.6,rng.uniform(.12,.42))
+        for _ in range(37):
+            depth = rng.random() ** 2
+            y = round(144+241*depth,1)
+            x = 480+rng.gauss(0,15+depth*55)
+            half = rng.uniform(3,18+depth*22)
+            color = rng.choice([CREAM,'#ffd38d','#fc9779'])
+            yield _line((x-half,y),(x+half,y),color,1.2+depth*1.9,(1-.82*depth)*rng.uniform(.45,1))
+        yield '</g>'
     yield '</g>'
 
 
 def _reflections():
-    yield '<g id="cargo-reflections">'
+    yield '<g id="cargo-reflections" class="glint-c">'
     # Soft broken reflections of container & bridge colors on foreground harbor water
     reflections = [
         (456, 296, 94, 3.6, "#2c6d96", 0.26),
@@ -584,9 +448,9 @@ def _reflections():
 def _lighthouse_headland():
     yield '<g id="lighthouse-headland">'
 
-    # Long soft shadow cast by headland & stone jetty down-right across the water
+    # Shadow beneath the headland and the jetty.
     yield (
-        '<path d="M10 318 L244 286 L286 295 L252 316 L198 335 L10 340 Z" '
+        '<path d="M-4 318 L244 286 L286 295 L252 316 L198 335 L-4 340 Z" '
         'fill="url(#water-shadow)" opacity="0.82"/>'
     )
 
@@ -914,7 +778,7 @@ def _container(ox, oy, u0, v0, z0, label, prefix, text_fill, shadow_fill, top_ao
 
 
 def _cargo_vessel():
-    """Draw the hero 2.5D cargo vessel on the right side in exact oblique projection."""
+    """Draw the cargo vessel in deck coordinates, facing west."""
     ox, oy = 382.0, 280.0
     p = lambda u, v, z=0.0: _pt(ox, oy, u, v, z)
 
@@ -1116,10 +980,13 @@ def _cargo_vessel():
         yield f'<rect x="{_f(w1[0])}" y="{_f(w1[1])}" width="9.5" height="8" rx="1.2" fill="#1d264c"/>'
         yield f'<rect x="{_f(w1[0]+1.2)}" y="{_f(w1[1]+1.2)}" width="7.1" height="5.6" rx="0.5" fill="#7be8e0" opacity="0.84"/>'
 
-    # Exhaust Funnel mounted cleanly aft of Tier 2 (u=438..458, v=28..52, z=106..158)
-    for ex, ey, er, eop in [(472, 106, 7.2, 0.20), (487, 101, 9.2, 0.14), (504, 97, 10.8, 0.08)]:
-        fx_s, _ = p(ex, 40, 158)
-        yield f'<ellipse cx="{_f(fx_s)}" cy="{_f(ey)}" rx="{_f(er*1.5)}" ry="{_f(er*0.72)}" fill="{CREAM}" opacity="{eop}"/>'
+    # Exhaust funnel
+    # Local origins keep the exhaust attached to the moving funnel.
+    yield '<g transform="translate(852 107)">'
+    for phase in range(4):
+        yield (f'<ellipse class="plume" style="animation-delay:-{phase}s" '
+               f'rx="9" ry="5" opacity="0" fill="{CREAM}"/>')
+    yield '</g>'
     yield from _box_faces(
         ox, oy, 436, 28, 106, 21, 24, 52,
         top="#1f2347",
@@ -1196,41 +1063,19 @@ def _cargo_vessel():
 
 
 def _typography():
-    """Upper-left high-contrast title block (crisp at 960px and 360px)."""
     yield '<g id="header-title">'
-    # Primary Name: Lixus Thinh
-    yield (
-        f'<text x="42" y="68" font-family="{FONT_STACK}" font-size="46" '
-        f'font-weight="800" letter-spacing="-0.6" fill="#12102b" opacity="0.72">Lixus Thinh</text>'
-    )
-    yield (
-        f'<text x="40" y="66" font-family="{FONT_STACK}" font-size="46" '
-        f'font-weight="800" letter-spacing="-0.6" fill="{CREAM}">Lixus Thinh</text>'
-    )
-
-    # Clean two-tone maritime accent rule (coral + teal)
-    yield f'<rect x="41" y="77" width="52" height="3.2" rx="1.6" fill="{CORAL}"/>'
-    yield f'<rect x="99" y="77" width="24" height="3.2" rx="1.6" fill="{TEAL}"/>'
-
-    # Subtitle: Machine Learning & Applications
-    yield (
-        f'<text x="41.5" y="106.5" font-family="{FONT_STACK}" font-size="20.5" '
-        f'font-weight="600" letter-spacing="0.25" fill="#12102b" opacity="0.72">'
-        f'Machine Learning &amp; Applications</text>'
-    )
-    yield (
-        f'<text x="40" y="105" font-family="{FONT_STACK}" font-size="20.5" '
-        f'font-weight="600" letter-spacing="0.25" fill="{TEAL}">'
-        f'Machine Learning &amp; Applications</text>'
-    )
+    yield (f'<text x="33" y="63" font-family="{FONT_STACK}" font-size="54" '
+           f'font-weight="800" letter-spacing="-2" fill="{CREAM}">Lixus Thinh</text>')
+    yield (f'<text x="36" y="92" font-family="{FONT_STACK}" font-size="20" '
+           'font-weight="500" fill="#b5f5ef">Machine Learning &amp; Applications</text>')
     yield '</g>'
 
 
 def banner():
-    """Yield SVG lines for the self-contained 960x340 2.5D harbor diorama banner."""
+    """Yield SVG lines for the self-contained 960x414 2.5D harbor diorama banner."""
     yield (
-        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" '
-        'viewBox="0 0 960 340" role="img" aria-labelledby="title">'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" '
+        'viewBox="0 0 960 414" role="img" aria-labelledby="title">'
     )
     yield (
         '<title id="title">Lixus Thinh — Machine Learning &amp; Applications. '
@@ -1244,15 +1089,24 @@ def banner():
     yield from _sky()
     yield from _distant_hills()
     yield from _water_base()
-    yield from _buoy(342, 232, 0.56, "buoy-b")
-    # Leave room for the mast below the title and pass behind the breakwater.
-    yield '<g class="crossing"><g transform="translate(110 68) scale(.83)">'
+    # Keep all physical obstacles in the far band. Including its cast shadow,
+    # the headland ends at y=173. The mast stays below it throughout the swell.
+    yield '<g id="far-bank">'
+    yield '<g transform="translate(960 -65) scale(-.7 .7)">'
+    yield from _lighthouse_headland()
+    yield '</g>'
+    yield from _buoy(195, 163, .52, "buoy-a")
+    yield from _buoy(703, 163, .4, "buoy-b")
+    yield '</g>'
+    yield '<g class="crossing"><g transform="translate(110 141) scale(.83)">'
     yield from _reflections()
     yield '<g class="swell">'
     yield from _cargo_vessel()
-    yield '</g></g></g>'
-    yield from _lighthouse_headland()
-    yield from _buoy(290, 294, 1.0, "buoy-a")
+    yield '</g>'
+    yield ('<path class="foam" d="M825 285q69 2 123 -9M849 289l99 1" '
+           'stroke="#c5fbeb" opacity=".7" stroke-width="1.7" stroke-linecap="round" '
+           'stroke-dasharray="13 12 4 11 20 8" fill="none"/>')
+    yield '</g></g>'
     yield from _typography()
     yield '</g>'
     yield '</svg>'

@@ -453,13 +453,17 @@ def stats(rows, langs, mobile=False):
     return "\n".join(out + ["</g></svg>\n"])
 
 
-def render(rows, langs):
+def render_banner():
     OUT.mkdir(exist_ok=True)
     banner = "\n".join(harbor.banner()) + "\n"
     (OUT / "harbor-voyage.svg").write_text(banner, encoding="utf-8")
     # An embedded SVG may not inherit the browser's motion preference.
     still = banner.replace(f"<style>{harbor.STYLE}</style>", "")
     (OUT / "banner-still.svg").write_text(still, encoding="utf-8")
+
+
+def render(rows, langs):
+    render_banner()
     (OUT / "stats.svg").write_text(stats(rows, langs), encoding="utf-8")
     (OUT / "stats-mobile.svg").write_text(stats(rows, langs, mobile=True), encoding="utf-8")
 
