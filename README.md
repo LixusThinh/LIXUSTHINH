@@ -13,7 +13,7 @@ Earlier, I [compared DQN with BOLA and rate-based policies](https://github.com/L
 
 ### Selected projects
 
-- **[Harbor Economy](https://github.com/LixusThinh/harbor-economy)** · How much bread can a port ship out before its residents go hungry? I use a deterministic TypeScript simulation to compare how bots manage workers, production and shipping.
+- **[Harbor Economy](https://github.com/LixusThinh/harbor-economy)** · **[Play Demo](https://lixusthinh.github.io/harbor-economy/)** · How much bread can a port ship out before its residents go hungry? I use a deterministic TypeScript simulation to compare how bots manage workers, production and shipping.
 - **[Xiangqi Arena](https://github.com/LixusThinh/xiangqi-arena)** · I built the multiplayer lobby and worked on resuming interrupted games for our team’s online Chinese chess platform. [Play a game](https://xiangqi-arena-web.vercel.app/) · [My contributions](https://github.com/LixusThinh/xiangqi-arena/blob/develop/docs/portfolio/contributions.md)
 - **[SOS Mesh](https://github.com/LixusThinh/ble_emergency_app)** · I led a team building an Android app that relays messages between nearby phones over Bluetooth Low Energy. [How offline delivery works](https://github.com/LixusThinh/ble_emergency_app/blob/main/docs/portfolio/ARCHITECTURE_AND_CASE_STUDY.md)
 - **[DatSanVN](https://github.com/LixusThinh/dat-san-vn)** · I worked on availability checks, private booking updates and delayed payment responses for a sports field booking app. [What happens when two players book the same slot?](https://github.com/LixusThinh/dat-san-vn#when-two-players-pick-the-same-slot)
