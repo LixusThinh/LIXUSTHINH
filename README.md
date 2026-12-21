@@ -7,9 +7,9 @@ I’m Thinh, a third-year IT student in Ho Chi Minh City studying **Machine Lear
 
 ### Research
 
-**Does a higher video quality-of-experience score mean less time spent rebuffering?** In my [DQN comparison](https://github.com/LixusThinh/DQN_ABR_Project), DQN scored higher than BOLA on average (1.64 vs. 1.56), yet its [mean rebuffering ratio](https://github.com/LixusThinh/DQN_ABR_Project/blob/7e6b3dd430834b14b912c5c8a2485c2a9415942c/results/metrics.csv) was 1.49% versus BOLA’s 0.56% across 20 episodes per policy.
+**Can a video score higher while spending more time stalled?** In my [DQN experiment](https://github.com/LixusThinh/DQN_ABR_Project), DQN averaged a higher quality of experience (QoE) score than BOLA (1.64 vs. 1.56). It also spent a larger share of time rebuffering (1.49% vs. 0.56%). [See the results for 20 synthetic episodes per policy](https://github.com/LixusThinh/DQN_ABR_Project/blob/main/docs/portfolio/tradeoffs.md).
 
-I built [GoStreamRL](https://github.com/LixusThinh/GoStreamRL) to replay network traces and measure startup delay, buffer levels and stalls. Next, I plan to test a risk-aware Double DQN policy on unseen traces.
+I built [GoStreamRL](https://github.com/LixusThinh/GoStreamRL) to replay network traces and measure startup delay, buffer levels and stalls. [Try a two-segment example](https://github.com/LixusThinh/GoStreamRL/blob/main/docs/portfolio/reproduce.md) to see how an outage drains the buffer. Next, I plan to test risk-aware Double DQN on unseen traces.
 
 I’ve also explored [content-aware rewards for streaming](https://github.com/LixusThinh/abr-content-aware). I’m studying multi-view clustering and language models.
 
