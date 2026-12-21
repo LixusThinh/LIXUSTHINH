@@ -456,7 +456,7 @@ def stats(rows, langs, mobile=False):
 def render(rows, langs):
     OUT.mkdir(exist_ok=True)
     banner = "\n".join(harbor.banner()) + "\n"
-    (OUT / "banner.svg").write_text(banner, encoding="utf-8")
+    (OUT / "harbor-voyage.svg").write_text(banner, encoding="utf-8")
     # An embedded SVG may not inherit the browser's motion preference.
     still = banner.replace(f"<style>{harbor.STYLE}</style>", "")
     (OUT / "banner-still.svg").write_text(still, encoding="utf-8")

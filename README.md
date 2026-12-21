@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="generated/banner-still.svg">
-  <img src="generated/banner.svg" alt="Lixus Thinh — a cargo ship carrying Go, Rust, C++ and Python containers at sunset">
+  <img src="generated/harbor-voyage.svg" alt="Lixus Thinh — a cargo ship carrying Go, Rust, C++ and Python containers at sunset">
 </picture>
 
 I’m Thinh, a third-year IT student in Ho Chi Minh City studying **Machine Learning & Applications**. I work on video streaming and economic simulation. My current research interests include multi-view clustering and language models.
