@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="425" viewBox="0 0 400 425" role="img" aria-labelledby="title">
-<title id="title">Contributions (1y) 489, Public repos 16, Stars 2, Forks 0, Followers 3. Languages by bytes of code: TypeScript 64.4%, Dart 13.1%, Python 8.6%, JavaScript 3.5%, C# 3.1%, Java 2.3%, HTML 2.3%, Other 2.8%</title>
+<title id="title">Contributions (1y) 591, Public repos 17, Stars 2, Forks 0, Followers 3. Languages by bytes of code: TypeScript 58.9%, Python 17.1%, Dart 11.3%, JavaScript 3.7%, C# 2.7%, Java 2.0%, HTML 1.9%, Other 2.5%</title>
 <defs>
   <linearGradient id="sm-bg" x1="0" y1="0" x2="0.4" y2="1">
     <stop offset="0%" stop-color="#0d1b33"/>
@@ -50,9 +50,9 @@
 <rect x="62" y="43" width="16" height="2.6" rx="1.3" fill="#66e5dc"/>
 <rect x="20" y="52" width="355" height="26" rx="6" fill="#1b264a" opacity="0.52"/>
 <text x="26" y="70" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Contributions (1y)</text>
-<text x="369" y="70.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">489</text>
+<text x="369" y="70.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">591</text>
 <text x="26" y="100" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Public repos</text>
-<text x="369" y="100.5" text-anchor="end" font-size="19" font-weight="700" fill="#ff896b">16</text>
+<text x="369" y="100.5" text-anchor="end" font-size="19" font-weight="700" fill="#ff896b">17</text>
 <rect x="20" y="112" width="355" height="26" rx="6" fill="#1b264a" opacity="0.52"/>
 <text x="26" y="130" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Stars</text>
 <text x="369" y="130.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">2</text>
@@ -66,54 +66,54 @@
 <text x="26" y="242" text-anchor="start" font-size="16.5" font-weight="700" fill="#fff1cf">Languages by code size</text>
 <polygon points="25,274.5 366.5,274.5 373,274 32.5,274" fill="#061020" opacity="0.68"/>
 <polygon points="26,262 363.5,262 369,258.5 31.5,258.5" fill="url(#sm-trough)"/>
-<polygon points="26,262 243.33,262 248.83,258.5 31.5,258.5" fill="#93e4e2"/>
-<path fill="#57dded" d="M26 262h217.33v11.5h-217.33z"/>
-<path fill="#48b2c6" d="M26 270.74h217.33v2.76h-217.33z"/>
-<line x1="26.4" y1="262.4" x2="242.93" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<polygon points="243.33,262 287.52,262 293.02,258.5 248.83,258.5" fill="#ffb083"/>
-<path fill="#ff8c58" d="M243.33 262h44.18v11.5h-44.18z"/>
-<path fill="#cb7352" d="M243.33 270.74h44.18v2.76h-44.18z"/>
-<line x1="243.73" y1="262.4" x2="287.12" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="243.33" y1="262" x2="243.33" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="243.33" y1="262" x2="248.83" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="287.52,262 316.44,262 321.94,258.5 293.02,258.5" fill="#ffdb95"/>
-<path fill="#ffcf75" d="M287.52 262h28.92v11.5h-28.92z"/>
-<path fill="#cba769" d="M287.52 270.74h28.92v2.76h-28.92z"/>
-<line x1="287.92" y1="262.4" x2="316.04" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="287.52" y1="262" x2="287.52" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="287.52" y1="262" x2="293.02" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="316.44,262 328.19,262 333.69,258.5 321.94,258.5" fill="#a1c3ec"/>
-<path fill="#6ca9fc" d="M316.44 262h11.75v11.5h-11.75z"/>
-<path fill="#598ad2" d="M316.44 270.74h11.75v2.76h-11.75z"/>
-<line x1="316.84" y1="262.4" x2="327.79" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="316.44" y1="262" x2="316.44" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="316.44" y1="262" x2="321.94" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="328.19,262 338.64,262 344.14,258.5 333.69,258.5" fill="#d5c0e2"/>
-<path fill="#bda4ed" d="M328.19 262h10.44v11.5h-10.44z"/>
-<path fill="#9886c6" d="M328.19 270.74h10.44v2.76h-10.44z"/>
-<line x1="328.59" y1="262.4" x2="338.24" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="328.19" y1="262" x2="328.19" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="328.19" y1="262" x2="333.69" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="338.64,262 346.37,262 351.87,258.5 344.14,258.5" fill="#a5e2bb"/>
-<path fill="#72d9b0" d="M338.64 262h7.73v11.5h-7.73z"/>
-<path fill="#5daf97" d="M338.64 270.74h7.73v2.76h-7.73z"/>
-<line x1="339.04" y1="262.4" x2="345.97" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="338.64" y1="262" x2="338.64" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="338.64" y1="262" x2="344.14" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="346.37,262 353.99,262 359.49,258.5 351.87,258.5" fill="#eca0a3"/>
-<path fill="#e2728b" d="M346.37 262h7.63v11.5h-7.63z"/>
-<path fill="#b55f7a" d="M346.37 270.74h7.63v2.76h-7.63z"/>
-<line x1="346.77" y1="262.4" x2="353.59" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="346.37" y1="262" x2="346.37" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="346.37" y1="262" x2="351.87" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
-<polygon points="353.99,262 363.5,262 369,258.5 359.49,258.5" fill="#bac0c3"/>
+<polygon points="26,262 224.66,262 230.16,258.5 31.5,258.5" fill="#93e4e2"/>
+<path fill="#57dded" d="M26 262h198.66v11.5h-198.66z"/>
+<path fill="#48b2c6" d="M26 270.74h198.66v2.76h-198.66z"/>
+<line x1="26.4" y1="262.4" x2="224.26" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<polygon points="224.66,262 282.29,262 287.79,258.5 230.16,258.5" fill="#ffdb95"/>
+<path fill="#ffcf75" d="M224.66 262h57.63v11.5h-57.63z"/>
+<path fill="#cba769" d="M224.66 270.74h57.63v2.76h-57.63z"/>
+<line x1="225.06" y1="262.4" x2="281.89" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="224.66" y1="262" x2="224.66" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="224.66" y1="262" x2="230.16" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="282.29,262 320.35,262 325.85,258.5 287.79,258.5" fill="#ffb083"/>
+<path fill="#ff8c58" d="M282.29 262h38.06v11.5h-38.06z"/>
+<path fill="#cb7352" d="M282.29 270.74h38.06v2.76h-38.06z"/>
+<line x1="282.69" y1="262.4" x2="319.95" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="282.29" y1="262" x2="282.29" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="282.29" y1="262" x2="287.79" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="320.35,262 333,262 338.5,258.5 325.85,258.5" fill="#a1c3ec"/>
+<path fill="#6ca9fc" d="M320.35 262h12.65v11.5h-12.65z"/>
+<path fill="#598ad2" d="M320.35 270.74h12.65v2.76h-12.65z"/>
+<line x1="320.75" y1="262.4" x2="332.6" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="320.35" y1="262" x2="320.35" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="320.35" y1="262" x2="325.85" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="333,262 342,262 347.5,258.5 338.5,258.5" fill="#d5c0e2"/>
+<path fill="#bda4ed" d="M333 262h9v11.5h-9z"/>
+<path fill="#9886c6" d="M333 270.74h9v2.76h-9z"/>
+<line x1="333.4" y1="262.4" x2="341.6" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="333" y1="262" x2="333" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="333" y1="262" x2="338.5" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="342,262 348.66,262 354.16,258.5 347.5,258.5" fill="#a5e2bb"/>
+<path fill="#72d9b0" d="M342 262h6.66v11.5h-6.66z"/>
+<path fill="#5daf97" d="M342 270.74h6.66v2.76h-6.66z"/>
+<line x1="342.4" y1="262.4" x2="348.26" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="342" y1="262" x2="342" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="342" y1="262" x2="347.5" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="348.66,262 355.22,262 360.72,258.5 354.16,258.5" fill="#eca0a3"/>
+<path fill="#e2728b" d="M348.66 262h6.57v11.5h-6.57z"/>
+<path fill="#b55f7a" d="M348.66 270.74h6.57v2.76h-6.57z"/>
+<line x1="349.06" y1="262.4" x2="354.82" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="348.66" y1="262" x2="348.66" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="348.66" y1="262" x2="354.16" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="355.22,262 363.5,262 369,258.5 360.72,258.5" fill="#bac0c3"/>
 <polygon points="363.5,262 369,258.5 369,270 363.5,273.5" fill="#545e7a"/>
 <polygon points="363.5,269.13 369,265.63 369,270 363.5,273.5" fill="#66e5dc" opacity="0.18"/>
-<path fill="#93a5bc" d="M353.99 262h9.51v11.5h-9.51z"/>
-<path fill="#7786a0" d="M353.99 270.74h9.51v2.76h-9.51z"/>
-<line x1="354.39" y1="262.4" x2="363.1" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<line x1="353.99" y1="262" x2="353.99" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
-<line x1="353.99" y1="262" x2="359.49" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<path fill="#93a5bc" d="M355.22 262h8.28v11.5h-8.28z"/>
+<path fill="#7786a0" d="M355.22 270.74h8.28v2.76h-8.28z"/>
+<line x1="355.62" y1="262.4" x2="363.1" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="355.22" y1="262" x2="355.22" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="355.22" y1="262" x2="360.72" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
 <polygon points="27.5,305.2 38,305.2 41.7,304.8 30.7,304.8" fill="#071122" opacity="0.55"/>
 <polygon points="26,295.7 35.5,295.7 38.7,293.6 29.2,293.6" fill="#93e4e2"/>
 <polygon points="35.5,295.7 38.7,293.6 38.7,302.6 35.5,304.7" fill="#367a92"/>
@@ -122,25 +122,25 @@
 <path fill="#48b2c6" d="M26 302.54h9.5v2.16h-9.5z"/>
 <line x1="26.4" y1="296.1" x2="35.1" y2="296.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="45.2" y="304" text-anchor="start" font-size="13" font-weight="500" fill="#f3f7ff">TypeScript</text>
-<text x="191.5" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">64.4%</text>
+<text x="191.5" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">58.9%</text>
 <polygon points="205,305.2 215.5,305.2 219.2,304.8 208.2,304.8" fill="#071122" opacity="0.55"/>
-<polygon points="203.5,295.7 213,295.7 216.2,293.6 206.7,293.6" fill="#ffb083"/>
-<polygon points="213,295.7 216.2,293.6 216.2,302.6 213,304.7" fill="#8a5248"/>
+<polygon points="203.5,295.7 213,295.7 216.2,293.6 206.7,293.6" fill="#ffdb95"/>
+<polygon points="213,295.7 216.2,293.6 216.2,302.6 213,304.7" fill="#8a7456"/>
 <polygon points="213,301.28 216.2,299.18 216.2,302.6 213,304.7" fill="#66e5dc" opacity="0.18"/>
-<path fill="#ff8c58" d="M203.5 295.7h9.5v9h-9.5z"/>
-<path fill="#cb7352" d="M203.5 302.54h9.5v2.16h-9.5z"/>
+<path fill="#ffcf75" d="M203.5 295.7h9.5v9h-9.5z"/>
+<path fill="#cba769" d="M203.5 302.54h9.5v2.16h-9.5z"/>
 <line x1="203.9" y1="296.1" x2="212.6" y2="296.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<text x="222.7" y="304" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Dart</text>
-<text x="369" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">13.1%</text>
+<text x="222.7" y="304" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Python</text>
+<text x="369" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">17.1%</text>
 <polygon points="27.5,335.2 38,335.2 41.7,334.8 30.7,334.8" fill="#071122" opacity="0.55"/>
-<polygon points="26,325.7 35.5,325.7 38.7,323.6 29.2,323.6" fill="#ffdb95"/>
-<polygon points="35.5,325.7 38.7,323.6 38.7,332.6 35.5,334.7" fill="#8a7456"/>
+<polygon points="26,325.7 35.5,325.7 38.7,323.6 29.2,323.6" fill="#ffb083"/>
+<polygon points="35.5,325.7 38.7,323.6 38.7,332.6 35.5,334.7" fill="#8a5248"/>
 <polygon points="35.5,331.28 38.7,329.18 38.7,332.6 35.5,334.7" fill="#66e5dc" opacity="0.18"/>
-<path fill="#ffcf75" d="M26 325.7h9.5v9h-9.5z"/>
-<path fill="#cba769" d="M26 332.54h9.5v2.16h-9.5z"/>
+<path fill="#ff8c58" d="M26 325.7h9.5v9h-9.5z"/>
+<path fill="#cb7352" d="M26 332.54h9.5v2.16h-9.5z"/>
 <line x1="26.4" y1="326.1" x2="35.1" y2="326.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
-<text x="45.2" y="334" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Python</text>
-<text x="191.5" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">8.6%</text>
+<text x="45.2" y="334" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Dart</text>
+<text x="191.5" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">11.3%</text>
 <polygon points="205,335.2 215.5,335.2 219.2,334.8 208.2,334.8" fill="#071122" opacity="0.55"/>
 <polygon points="203.5,325.7 213,325.7 216.2,323.6 206.7,323.6" fill="#a1c3ec"/>
 <polygon points="213,325.7 216.2,323.6 216.2,332.6 213,334.7" fill="#40609a"/>
@@ -149,7 +149,7 @@
 <path fill="#598ad2" d="M203.5 332.54h9.5v2.16h-9.5z"/>
 <line x1="203.9" y1="326.1" x2="212.6" y2="326.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="222.7" y="334" text-anchor="start" font-size="13" font-weight="500" fill="#f3f7ff">JavaScript</text>
-<text x="369" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">3.5%</text>
+<text x="369" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">3.7%</text>
 <polygon points="27.5,365.2 38,365.2 41.7,364.8 30.7,364.8" fill="#071122" opacity="0.55"/>
 <polygon points="26,355.7 35.5,355.7 38.7,353.6 29.2,353.6" fill="#d5c0e2"/>
 <polygon points="35.5,355.7 38.7,353.6 38.7,362.6 35.5,364.7" fill="#685e92"/>
@@ -158,7 +158,7 @@
 <path fill="#9886c6" d="M26 362.54h9.5v2.16h-9.5z"/>
 <line x1="26.4" y1="356.1" x2="35.1" y2="356.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="45.2" y="364" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">C#</text>
-<text x="191.5" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">3.1%</text>
+<text x="191.5" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.7%</text>
 <polygon points="205,365.2 215.5,365.2 219.2,364.8 208.2,364.8" fill="#071122" opacity="0.55"/>
 <polygon points="203.5,355.7 213,355.7 216.2,353.6 206.7,353.6" fill="#a5e2bb"/>
 <polygon points="213,355.7 216.2,353.6 216.2,362.6 213,364.7" fill="#437874"/>
@@ -167,7 +167,7 @@
 <path fill="#5daf97" d="M203.5 362.54h9.5v2.16h-9.5z"/>
 <line x1="203.9" y1="356.1" x2="212.6" y2="356.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="222.7" y="364" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Java</text>
-<text x="369" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.3%</text>
+<text x="369" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.0%</text>
 <polygon points="27.5,395.2 38,395.2 41.7,394.8 30.7,394.8" fill="#071122" opacity="0.55"/>
 <polygon points="26,385.7 35.5,385.7 38.7,383.6 29.2,383.6" fill="#eca0a3"/>
 <polygon points="35.5,385.7 38.7,383.6 38.7,392.6 35.5,394.7" fill="#7b4562"/>
@@ -176,7 +176,7 @@
 <path fill="#b55f7a" d="M26 392.54h9.5v2.16h-9.5z"/>
 <line x1="26.4" y1="386.1" x2="35.1" y2="386.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="45.2" y="394" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">HTML</text>
-<text x="191.5" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.3%</text>
+<text x="191.5" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">1.9%</text>
 <polygon points="205,395.2 215.5,395.2 219.2,394.8 208.2,394.8" fill="#071122" opacity="0.55"/>
 <polygon points="203.5,385.7 213,385.7 216.2,383.6 206.7,383.6" fill="#bac0c3"/>
 <polygon points="213,385.7 216.2,383.6 216.2,392.6 213,394.7" fill="#545e7a"/>
@@ -185,5 +185,5 @@
 <path fill="#7786a0" d="M203.5 392.54h9.5v2.16h-9.5z"/>
 <line x1="203.9" y1="386.1" x2="212.6" y2="386.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
 <text x="222.7" y="394" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Other</text>
-<text x="369" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.8%</text>
+<text x="369" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.5%</text>
 </g></svg>
