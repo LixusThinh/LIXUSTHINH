@@ -1,49 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="385" viewBox="0 0 400 385" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="425" viewBox="0 0 400 425" role="img" aria-labelledby="title">
 <title id="title">Contributions (1y) 489, Public repos 16, Stars 2, Forks 0, Followers 3. Languages by bytes of code: TypeScript 64.4%, Dart 13.1%, Python 8.6%, JavaScript 3.5%, C# 3.1%, Java 2.3%, HTML 2.3%, Other 2.8%</title>
-<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
-<path fill="#101e35" d="M0 0h400v385h-400z"/>
-<text x="18" y="55" text-anchor="start" font-size="17" font-weight="400" fill="#c3d4e6">Contributions (1y)</text>
-<text x="382" y="55" text-anchor="end" font-size="19" font-weight="700" fill="#51ebff">489</text>
-<text x="18" y="82" text-anchor="start" font-size="17" font-weight="400" fill="#c3d4e6">Public repos</text>
-<text x="382" y="82" text-anchor="end" font-size="19" font-weight="700" fill="#ffa06e">16</text>
-<text x="18" y="109" text-anchor="start" font-size="17" font-weight="400" fill="#c3d4e6">Stars</text>
-<text x="382" y="109" text-anchor="end" font-size="19" font-weight="700" fill="#51ebff">2</text>
-<text x="18" y="136" text-anchor="start" font-size="17" font-weight="400" fill="#c3d4e6">Forks</text>
-<text x="382" y="136" text-anchor="end" font-size="19" font-weight="700" fill="#ffa06e">0</text>
-<text x="18" y="163" text-anchor="start" font-size="17" font-weight="400" fill="#c3d4e6">Followers</text>
-<text x="382" y="163" text-anchor="end" font-size="19" font-weight="700" fill="#51ebff">3</text>
-<text x="18" y="28" text-anchor="start" font-size="18" font-weight="700" fill="#fff2ce">GitHub</text>
-<text x="18" y="201" text-anchor="start" font-size="17" font-weight="700" fill="#fff2ce">Languages by code size</text>
-<path fill="#57dded" d="M18 215h234.397v10h-234.397z"/>
-<path fill="#57dded" d="M18 243h10v10h-10z"/>
-<text x="36" y="254" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">TypeScript</text>
-<text x="186" y="254" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">64.4%</text>
-<path fill="#ff8c58" d="M252.397 215h47.653v10h-47.653z"/>
-<path fill="#ff8c58" d="M210 243h10v10h-10z"/>
-<text x="228" y="254" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Dart</text>
-<text x="378" y="254" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">13.1%</text>
-<path fill="#ffcf75" d="M300.05 215h31.193v10h-31.193z"/>
-<path fill="#ffcf75" d="M18 273h10v10h-10z"/>
-<text x="36" y="284" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Python</text>
-<text x="186" y="284" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">8.6%</text>
-<path fill="#6ca9fc" d="M331.243 215h12.678v10h-12.678z"/>
-<path fill="#6ca9fc" d="M210 273h10v10h-10z"/>
-<text x="228" y="284" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">JavaScript</text>
-<text x="378" y="284" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.5%</text>
-<path fill="#bda4ed" d="M343.921 215h11.265v10h-11.265z"/>
-<path fill="#bda4ed" d="M18 303h10v10h-10z"/>
-<text x="36" y="314" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">C#</text>
-<text x="186" y="314" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">3.1%</text>
-<path fill="#72d9b0" d="M355.186 215h8.335v10h-8.335z"/>
-<path fill="#72d9b0" d="M210 303h10v10h-10z"/>
-<text x="228" y="314" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Java</text>
-<text x="378" y="314" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.3%</text>
-<path fill="#e2728b" d="M363.52 215h8.225v10h-8.225z"/>
-<path fill="#e2728b" d="M18 333h10v10h-10z"/>
-<text x="36" y="344" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">HTML</text>
-<text x="186" y="344" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.3%</text>
-<path fill="#93a5bc" d="M371.745 215h10.255v10h-10.255z"/>
-<path fill="#93a5bc" d="M210 333h10v10h-10z"/>
-<text x="228" y="344" text-anchor="start" font-size="16" font-weight="400" fill="#f2f7ff">Other</text>
-<text x="378" y="344" text-anchor="end" font-size="15" font-weight="400" fill="#c3d4e6">2.8%</text>
+<defs>
+  <linearGradient id="sm-bg" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0%" stop-color="#0d1b33"/>
+    <stop offset="100%" stop-color="#081427"/>
+  </linearGradient>
+  <linearGradient id="sm-card" x1="0.06" y1="0" x2="0.94" y2="1">
+    <stop offset="0%" stop-color="#302959"/>
+    <stop offset="44%" stop-color="#1e2a50"/>
+    <stop offset="100%" stop-color="#102944"/>
+  </linearGradient>
+  <radialGradient id="sm-sunset" cx="0.06" cy="0.04" r="0.62">
+    <stop offset="0%" stop-color="#ff896b" stop-opacity="0.22"/>
+    <stop offset="42%" stop-color="#a85472" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#302959" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sm-teal-bounce" cx="0.94" cy="0.96" r="0.48">
+    <stop offset="0%" stop-color="#66e5dc" stop-opacity="0.14"/>
+    <stop offset="55%" stop-color="#66e5dc" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#102944" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sm-rim" x1="0" y1="0" x2="1" y2="0.35">
+    <stop offset="0%" stop-color="#fff1cf" stop-opacity="0.72"/>
+    <stop offset="32%" stop-color="#ff896b" stop-opacity="0.44"/>
+    <stop offset="72%" stop-color="#66e5dc" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#66e5dc" stop-opacity="0.08"/>
+  </linearGradient>
+  <linearGradient id="sm-tile" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#272d58" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#0f233f" stop-opacity="0.76"/>
+  </linearGradient>
+  <linearGradient id="sm-trough" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#081326" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#132946" stop-opacity="0.50"/>
+  </linearGradient>
+</defs>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<path fill="url(#sm-bg)" d="M0 0h400v425h-400z"/>
+<rect x="15" y="15" width="379" height="404" rx="12" fill="#050d1c" opacity="0.72"/>
+<rect x="13" y="13" width="379" height="404" rx="12" fill="#131a3a"/>
+<rect x="13" y="13" width="379" height="404" rx="12" fill="url(#sm-teal-bounce)"/>
+<rect x="8" y="8" width="379" height="404" rx="12" fill="url(#sm-card)"/>
+<rect x="8" y="8" width="379" height="404" rx="12" fill="url(#sm-sunset)"/>
+<rect x="8" y="8" width="379" height="404" rx="12" fill="url(#sm-teal-bounce)"/>
+<rect x="8" y="8" width="379" height="404" rx="12" fill="none" stroke="#081224" stroke-width="1.0" opacity="0.65"/>
+<rect x="8.6" y="8.6" width="377.8" height="402.8" rx="11.4" fill="none" stroke="url(#sm-rim)" stroke-width="1.35"/>
+<text x="26" y="36" text-anchor="start" font-size="18" font-weight="700" fill="#fff1cf">GitHub</text>
+<rect x="26" y="43" width="32" height="2.6" rx="1.3" fill="#ff896b"/>
+<rect x="62" y="43" width="16" height="2.6" rx="1.3" fill="#66e5dc"/>
+<rect x="20" y="52" width="355" height="26" rx="6" fill="#1b264a" opacity="0.52"/>
+<text x="26" y="70" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Contributions (1y)</text>
+<text x="369" y="70.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">489</text>
+<text x="26" y="100" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Public repos</text>
+<text x="369" y="100.5" text-anchor="end" font-size="19" font-weight="700" fill="#ff896b">16</text>
+<rect x="20" y="112" width="355" height="26" rx="6" fill="#1b264a" opacity="0.52"/>
+<text x="26" y="130" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Stars</text>
+<text x="369" y="130.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">2</text>
+<text x="26" y="160" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Forks</text>
+<text x="369" y="160.5" text-anchor="end" font-size="19" font-weight="700" fill="#ff896b">0</text>
+<rect x="20" y="172" width="355" height="26" rx="6" fill="#1b264a" opacity="0.52"/>
+<text x="26" y="190" text-anchor="start" font-size="16" font-weight="500" fill="#c8d8e9">Followers</text>
+<text x="369" y="190.5" text-anchor="end" font-size="19" font-weight="700" fill="#66e5dc">3</text>
+<line x1="26" y1="220" x2="369" y2="220" stroke="#091326" stroke-width="1.2" stroke-linecap="round" opacity="0.72"/>
+<line x1="26" y1="221.1" x2="369" y2="221.1" stroke="#fff1cf" stroke-width="0.7" stroke-linecap="round" opacity="0.14"/>
+<text x="26" y="242" text-anchor="start" font-size="16.5" font-weight="700" fill="#fff1cf">Languages by code size</text>
+<polygon points="25,274.5 366.5,274.5 373,274 32.5,274" fill="#061020" opacity="0.68"/>
+<polygon points="26,262 363.5,262 369,258.5 31.5,258.5" fill="url(#sm-trough)"/>
+<polygon points="26,262 243.33,262 248.83,258.5 31.5,258.5" fill="#93e4e2"/>
+<path fill="#57dded" d="M26 262h217.33v11.5h-217.33z"/>
+<path fill="#48b2c6" d="M26 270.74h217.33v2.76h-217.33z"/>
+<line x1="26.4" y1="262.4" x2="242.93" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<polygon points="243.33,262 287.52,262 293.02,258.5 248.83,258.5" fill="#ffb083"/>
+<path fill="#ff8c58" d="M243.33 262h44.18v11.5h-44.18z"/>
+<path fill="#cb7352" d="M243.33 270.74h44.18v2.76h-44.18z"/>
+<line x1="243.73" y1="262.4" x2="287.12" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="243.33" y1="262" x2="243.33" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="243.33" y1="262" x2="248.83" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="287.52,262 316.44,262 321.94,258.5 293.02,258.5" fill="#ffdb95"/>
+<path fill="#ffcf75" d="M287.52 262h28.92v11.5h-28.92z"/>
+<path fill="#cba769" d="M287.52 270.74h28.92v2.76h-28.92z"/>
+<line x1="287.92" y1="262.4" x2="316.04" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="287.52" y1="262" x2="287.52" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="287.52" y1="262" x2="293.02" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="316.44,262 328.19,262 333.69,258.5 321.94,258.5" fill="#a1c3ec"/>
+<path fill="#6ca9fc" d="M316.44 262h11.75v11.5h-11.75z"/>
+<path fill="#598ad2" d="M316.44 270.74h11.75v2.76h-11.75z"/>
+<line x1="316.84" y1="262.4" x2="327.79" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="316.44" y1="262" x2="316.44" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="316.44" y1="262" x2="321.94" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="328.19,262 338.64,262 344.14,258.5 333.69,258.5" fill="#d5c0e2"/>
+<path fill="#bda4ed" d="M328.19 262h10.44v11.5h-10.44z"/>
+<path fill="#9886c6" d="M328.19 270.74h10.44v2.76h-10.44z"/>
+<line x1="328.59" y1="262.4" x2="338.24" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="328.19" y1="262" x2="328.19" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="328.19" y1="262" x2="333.69" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="338.64,262 346.37,262 351.87,258.5 344.14,258.5" fill="#a5e2bb"/>
+<path fill="#72d9b0" d="M338.64 262h7.73v11.5h-7.73z"/>
+<path fill="#5daf97" d="M338.64 270.74h7.73v2.76h-7.73z"/>
+<line x1="339.04" y1="262.4" x2="345.97" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="338.64" y1="262" x2="338.64" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="338.64" y1="262" x2="344.14" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="346.37,262 353.99,262 359.49,258.5 351.87,258.5" fill="#eca0a3"/>
+<path fill="#e2728b" d="M346.37 262h7.63v11.5h-7.63z"/>
+<path fill="#b55f7a" d="M346.37 270.74h7.63v2.76h-7.63z"/>
+<line x1="346.77" y1="262.4" x2="353.59" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="346.37" y1="262" x2="346.37" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="346.37" y1="262" x2="351.87" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="353.99,262 363.5,262 369,258.5 359.49,258.5" fill="#bac0c3"/>
+<polygon points="363.5,262 369,258.5 369,270 363.5,273.5" fill="#545e7a"/>
+<polygon points="363.5,269.13 369,265.63 369,270 363.5,273.5" fill="#66e5dc" opacity="0.18"/>
+<path fill="#93a5bc" d="M353.99 262h9.51v11.5h-9.51z"/>
+<path fill="#7786a0" d="M353.99 270.74h9.51v2.76h-9.51z"/>
+<line x1="354.39" y1="262.4" x2="363.1" y2="262.4" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<line x1="353.99" y1="262" x2="353.99" y2="273.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+<line x1="353.99" y1="262" x2="359.49" y2="258.5" stroke="#0c1730" stroke-width="0.85" stroke-linecap="round" opacity="0.48"/>
+<polygon points="27.5,305.2 38,305.2 41.7,304.8 30.7,304.8" fill="#071122" opacity="0.55"/>
+<polygon points="26,295.7 35.5,295.7 38.7,293.6 29.2,293.6" fill="#93e4e2"/>
+<polygon points="35.5,295.7 38.7,293.6 38.7,302.6 35.5,304.7" fill="#367a92"/>
+<polygon points="35.5,301.28 38.7,299.18 38.7,302.6 35.5,304.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#57dded" d="M26 295.7h9.5v9h-9.5z"/>
+<path fill="#48b2c6" d="M26 302.54h9.5v2.16h-9.5z"/>
+<line x1="26.4" y1="296.1" x2="35.1" y2="296.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="45.2" y="304" text-anchor="start" font-size="13" font-weight="500" fill="#f3f7ff">TypeScript</text>
+<text x="191.5" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">64.4%</text>
+<polygon points="205,305.2 215.5,305.2 219.2,304.8 208.2,304.8" fill="#071122" opacity="0.55"/>
+<polygon points="203.5,295.7 213,295.7 216.2,293.6 206.7,293.6" fill="#ffb083"/>
+<polygon points="213,295.7 216.2,293.6 216.2,302.6 213,304.7" fill="#8a5248"/>
+<polygon points="213,301.28 216.2,299.18 216.2,302.6 213,304.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#ff8c58" d="M203.5 295.7h9.5v9h-9.5z"/>
+<path fill="#cb7352" d="M203.5 302.54h9.5v2.16h-9.5z"/>
+<line x1="203.9" y1="296.1" x2="212.6" y2="296.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="222.7" y="304" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Dart</text>
+<text x="369" y="304" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">13.1%</text>
+<polygon points="27.5,335.2 38,335.2 41.7,334.8 30.7,334.8" fill="#071122" opacity="0.55"/>
+<polygon points="26,325.7 35.5,325.7 38.7,323.6 29.2,323.6" fill="#ffdb95"/>
+<polygon points="35.5,325.7 38.7,323.6 38.7,332.6 35.5,334.7" fill="#8a7456"/>
+<polygon points="35.5,331.28 38.7,329.18 38.7,332.6 35.5,334.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#ffcf75" d="M26 325.7h9.5v9h-9.5z"/>
+<path fill="#cba769" d="M26 332.54h9.5v2.16h-9.5z"/>
+<line x1="26.4" y1="326.1" x2="35.1" y2="326.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="45.2" y="334" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Python</text>
+<text x="191.5" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">8.6%</text>
+<polygon points="205,335.2 215.5,335.2 219.2,334.8 208.2,334.8" fill="#071122" opacity="0.55"/>
+<polygon points="203.5,325.7 213,325.7 216.2,323.6 206.7,323.6" fill="#a1c3ec"/>
+<polygon points="213,325.7 216.2,323.6 216.2,332.6 213,334.7" fill="#40609a"/>
+<polygon points="213,331.28 216.2,329.18 216.2,332.6 213,334.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#6ca9fc" d="M203.5 325.7h9.5v9h-9.5z"/>
+<path fill="#598ad2" d="M203.5 332.54h9.5v2.16h-9.5z"/>
+<line x1="203.9" y1="326.1" x2="212.6" y2="326.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="222.7" y="334" text-anchor="start" font-size="13" font-weight="500" fill="#f3f7ff">JavaScript</text>
+<text x="369" y="334" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">3.5%</text>
+<polygon points="27.5,365.2 38,365.2 41.7,364.8 30.7,364.8" fill="#071122" opacity="0.55"/>
+<polygon points="26,355.7 35.5,355.7 38.7,353.6 29.2,353.6" fill="#d5c0e2"/>
+<polygon points="35.5,355.7 38.7,353.6 38.7,362.6 35.5,364.7" fill="#685e92"/>
+<polygon points="35.5,361.28 38.7,359.18 38.7,362.6 35.5,364.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#bda4ed" d="M26 355.7h9.5v9h-9.5z"/>
+<path fill="#9886c6" d="M26 362.54h9.5v2.16h-9.5z"/>
+<line x1="26.4" y1="356.1" x2="35.1" y2="356.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="45.2" y="364" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">C#</text>
+<text x="191.5" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">3.1%</text>
+<polygon points="205,365.2 215.5,365.2 219.2,364.8 208.2,364.8" fill="#071122" opacity="0.55"/>
+<polygon points="203.5,355.7 213,355.7 216.2,353.6 206.7,353.6" fill="#a5e2bb"/>
+<polygon points="213,355.7 216.2,353.6 216.2,362.6 213,364.7" fill="#437874"/>
+<polygon points="213,361.28 216.2,359.18 216.2,362.6 213,364.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#72d9b0" d="M203.5 355.7h9.5v9h-9.5z"/>
+<path fill="#5daf97" d="M203.5 362.54h9.5v2.16h-9.5z"/>
+<line x1="203.9" y1="356.1" x2="212.6" y2="356.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="222.7" y="364" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Java</text>
+<text x="369" y="364" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.3%</text>
+<polygon points="27.5,395.2 38,395.2 41.7,394.8 30.7,394.8" fill="#071122" opacity="0.55"/>
+<polygon points="26,385.7 35.5,385.7 38.7,383.6 29.2,383.6" fill="#eca0a3"/>
+<polygon points="35.5,385.7 38.7,383.6 38.7,392.6 35.5,394.7" fill="#7b4562"/>
+<polygon points="35.5,391.28 38.7,389.18 38.7,392.6 35.5,394.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#e2728b" d="M26 385.7h9.5v9h-9.5z"/>
+<path fill="#b55f7a" d="M26 392.54h9.5v2.16h-9.5z"/>
+<line x1="26.4" y1="386.1" x2="35.1" y2="386.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="45.2" y="394" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">HTML</text>
+<text x="191.5" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.3%</text>
+<polygon points="205,395.2 215.5,395.2 219.2,394.8 208.2,394.8" fill="#071122" opacity="0.55"/>
+<polygon points="203.5,385.7 213,385.7 216.2,383.6 206.7,383.6" fill="#bac0c3"/>
+<polygon points="213,385.7 216.2,383.6 216.2,392.6 213,394.7" fill="#545e7a"/>
+<polygon points="213,391.28 216.2,389.18 216.2,392.6 213,394.7" fill="#66e5dc" opacity="0.18"/>
+<path fill="#93a5bc" d="M203.5 385.7h9.5v9h-9.5z"/>
+<path fill="#7786a0" d="M203.5 392.54h9.5v2.16h-9.5z"/>
+<line x1="203.9" y1="386.1" x2="212.6" y2="386.1" stroke="#fff1cf" stroke-width="0.9" stroke-linecap="round" opacity="0.62"/>
+<text x="222.7" y="394" text-anchor="start" font-size="14.5" font-weight="500" fill="#f3f7ff">Other</text>
+<text x="369" y="394" text-anchor="end" font-size="13.5" font-weight="500" fill="#c8d8e9">2.8%</text>
 </g></svg>
