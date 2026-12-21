@@ -16,6 +16,9 @@ FONT_STACK = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial
 
 STYLE = """
 @media (prefers-reduced-motion: no-preference) {
+  /* Start mid-crossing. Both endpoints clear the frame, including the wake. */
+  .crossing { animation: sailWest 36s linear -14s infinite; }
+  .swell { animation: heave 6s ease-in-out infinite; }
   .buoy-a { animation: buoyBobA 5.2s ease-in-out infinite; }
   .buoy-b { animation: buoyBobB 6.4s ease-in-out infinite; }
   .glint-a { animation: glintPulse 4.6s ease-in-out infinite alternate; }
@@ -23,6 +26,14 @@ STYLE = """
   .glint-c { animation: glintDrift 7.5s ease-in-out infinite alternate; }
   .beam-glow { animation: beamPulse 6.8s ease-in-out infinite; }
   .beacon-dot { animation: beaconBlink 3.6s ease-in-out infinite; }
+}
+@keyframes sailWest {
+  from { transform: translateX(534px); }
+  to { transform: translateX(-896px); }
+}
+@keyframes heave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
 }
 @keyframes buoyBobA {
   0%, 100% { transform: translate(0px, 0px) rotate(-1.4deg); }
@@ -551,6 +562,11 @@ def _water_base():
         yield f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" rx="{_f(gh/2)}" fill="{col}" opacity="{op}"/>'
     yield '</g>'
 
+    yield '</g>'
+
+
+def _reflections():
+    yield '<g id="cargo-reflections">'
     # Soft broken reflections of container & bridge colors on foreground harbor water
     reflections = [
         (456, 296, 94, 3.6, "#2c6d96", 0.26),
@@ -1229,8 +1245,13 @@ def banner():
     yield from _distant_hills()
     yield from _water_base()
     yield from _buoy(342, 232, 0.56, "buoy-b")
-    yield from _lighthouse_headland()
+    # Leave room for the mast below the title and pass behind the breakwater.
+    yield '<g class="crossing"><g transform="translate(110 68) scale(.83)">'
+    yield from _reflections()
+    yield '<g class="swell">'
     yield from _cargo_vessel()
+    yield '</g></g></g>'
+    yield from _lighthouse_headland()
     yield from _buoy(290, 294, 1.0, "buoy-a")
     yield from _typography()
     yield '</g>'
